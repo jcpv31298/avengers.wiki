@@ -3,4 +3,4 @@
 This is my first wiki
 
 ## For more information
-Write here
+[Write here](Contact)
